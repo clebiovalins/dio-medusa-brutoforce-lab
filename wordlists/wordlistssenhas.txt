@@ -1,0 +1,7 @@
+123456
+password
+admin
+msfadmin
+root
+1234
+qwerty

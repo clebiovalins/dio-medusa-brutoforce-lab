@@ -1,0 +1,6 @@
+root
+admin
+msfadmin
+user
+guest
+test

